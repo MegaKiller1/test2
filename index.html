@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Тест: Текстури в Blender</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; background: #f9f9f9; }
+h1 { color: #2E86C1; }
+.question { margin-bottom: 15px; padding: 10px; background: #fff; border-radius: 5px; box-shadow: 0 0 5px #ccc; }
+.answers input { margin-right: 5px; }
+button { margin-top: 20px; padding: 10px 20px; font-size: 16px; cursor: pointer; }
+#result { margin-top: 20px; font-weight: bold; font-size: 18px; color: green; }
+</style>
+</head>
+<body>
+
+<h1>Тест: Основні налаштування текстур. Використання JPEG</h1>
+<form id="quizForm">
+
+<!-- Питання 1 -->
+<div class="question">
+<p>1. Що є правильним положенням за комп’ютером при роботі в Blender?</p>
+<div class="answers">
+<label><input type="radio" name="q1" value="1"> Спина рівна, правильне освітлення, відстань до монітора 50–70 см</label><br>
+<label><input type="radio" name="q1" value="0"> Лежачи на дивані з ноутбуком</label><br>
+<label><input type="radio" name="q1" value="0"> Спина зігнута, руки на столі</label>
+</div>
+</div>
+
+<!-- Питання 2 -->
+<div class="question">
+<p>2. Які формати растрових текстур можна використовувати в Blender?</p>
+<div class="answers">
+<label><input type="radio" name="q2" value="1"> JPEG, PNG</label><br>
+<label><input type="radio" name="q2" value="0"> DOC, PDF</label><br>
+<label><input type="radio" name="q2" value="0"> MP3, WAV</label>
+</div>
+</div>
+
+<!-- Питання 3 -->
+<div class="question">
+<p>3. Для чого використовується UV Mapping?</p>
+<div class="answers">
+<label><input type="radio" name="q3" value="1"> Щоб коректно накладати текстуру на об’єкт</label><br>
+<label><input type="radio" name="q3" value="0"> Щоб змінити колір об’єкта</label><br>
+<label><input type="radio" name="q3" value="0"> Для створення анімації</label>
+</div>
+</div>
+
+<!-- Питання 4 -->
+<div class="question">
+<p>4. Який шлях для додавання JPEG-текстури на об’єкт у Blender?</p>
+<div class="answers">
+<label><input type="radio" name="q4" value="1"> Material → Base Color → Image Texture → Open → вибір JPEG</label><br>
+<label><input type="radio" name="q4" value="0"> Object → Modifier → Warp</label><br>
+<label><input type="radio" name="q4" value="0"> File → Export → JPEG</label>
+</div>
+</div>
+
+<!-- Питання 5 -->
+<div class="question">
+<p>5. Які параметри текстури можна налаштувати?</p>
+<div class="answers">
+<label><input type="radio" name="q5" value="1"> Масштаб, положення, повторення</label><br>
+<label><input type="radio" name="q5" value="0"> Гучність, яскравість, контраст</label><br>
+<label><input type="radio" name="q5" value="0"> Прозорість, тіні, відбиття</label>
+</div>
+</div>
+
+<!-- Питання 6 -->
+<div class="question">
+<p>6. Що означає правильне використання JPEG-текстури?</p>
+<div class="answers">
+<label><input type="radio" name="q6" value="1"> Вибір відповідного формату та роздільної здатності</label><br>
+<label><input type="radio" name="q6" value="0"> Використання будь-якого зображення без змін</label><br>
+<label><input type="radio" name="q6" value="0"> Використання лише PNG</label>
+</div>
+</div>
+
+<!-- Питання 7 -->
+<div class="question">
+<p>7. Які переваги використання растрових текстур?</p>
+<div class="answers">
+<label><input type="radio" name="q7" value="1"> Реалістичний вигляд поверхні</label><br>
+<label><input type="radio" name="q7" value="0"> Зменшення кількості вершин</label><br>
+<label><input type="radio" name="q7" value="0"> Створення фізичних властивостей</label>
+</div>
+</div>
+
+<!-- Питання 8 -->
+<div class="question">
+<p>8. Що потрібно робити для безпечної роботи з текстурами?</p>
+<div class="answers">
+<label><input type="radio" name="q8" value="1"> Часто зберігати проєкт і уникати хаотичних рухів мишею</label><br>
+<label><input type="radio" name="q8" value="0"> Вимикати монітор на перерву</label><br>
+<label><input type="radio" name="q8" value="0"> Працювати в темній кімнаті</label>
+</div>
+</div>
+
+<!-- Питання 9 -->
+<div class="question">
+<p>9. Який режим накладання текстури дає точне позиціонування на об’єкті?</p>
+<div class="answers">
+<label><input type="radio" name="q9" value="1"> UV Mapping</label><br>
+<label><input type="radio" name="q9" value="0"> Object Mode</label><br>
+<label><input type="radio" name="q9" value="0"> Edit Mode</label>
+</div>
+</div>
+
+<!-- Питання 10 -->
+<div class="question">
+<p>10. Для чого робиться практична робота з JPEG-текстурами?</p>
+<div class="answers">
+<label><input type="radio" name="q10" value="1"> Щоб навчитися додавати та налаштовувати текстури на об’єктах</label><br>
+<label><input type="radio" name="q10" value="0"> Щоб малювати растрові картинки</label><br>
+<label><input type="radio" name="q10" value="0"> Щоб зберігати об’єкти у форматі JPEG</label>
+</div>
+</div>
+
+<button type="button" onclick="checkQuiz()">Перевірити</button>
+<div id="result"></div>
+
+<script>
+function checkQuiz() {
+    var total = 10;
+    var score = 0;
+    for (var i = 1; i <= total; i++) {
+        var q = document.getElementsByName('q' + i);
+        for (var j = 0; j < q.length; j++) {
+            if (q[j].checked && q[j].value == "1") {
+                score++;
+            }
+        }
+    }
+    var grade = Math.round(score / total * 12);
+    if (grade < 1) grade = 1;
+    document.getElementById('result').innerHTML = "Правильних відповідей: " + score + "/" + total +
+        "<br>Оцінка (1–12): " + grade;
+}
+</script>
+
+</body>
+</html>
